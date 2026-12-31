@@ -1,0 +1,70 @@
+[
+  {
+    "id": "stalled-pilot",
+    "question": "We are a bank with strict data rules and a stalled RAG pilot. Why should we talk to Alexandr?",
+    "mode": "recorded",
+    "startedAt": "2026-12-31T09:48:29.570Z",
+    "model": "prime-intellect/intellect-4",
+    "tools": [
+      "search_records",
+      "read_document",
+      "look_up_results"
+    ]
+  },
+  {
+    "id": "production-agent",
+    "question": "Have you taken an AI agent into production at a large company?",
+    "mode": "recorded",
+    "startedAt": "2026-12-31T09:48:28.277Z",
+    "model": "prime-intellect/intellect-4",
+    "tools": [
+      "search_records",
+      "look_up_timeline",
+      "look_up_results",
+      "read_document"
+    ]
+  },
+  {
+    "id": "private-data",
+    "question": "What do you do when a client cannot send data to public APIs?",
+    "mode": "recorded",
+    "startedAt": "2026-12-31T09:48:35.776Z",
+    "model": "prime-intellect/intellect-4",
+    "tools": [
+      "search_records",
+      "read_document"
+    ]
+  },
+  {
+    "id": "uzbekistan",
+    "question": "What did you build for small businesses in Uzbekistan?",
+    "mode": "recorded",
+    "startedAt": "2026-12-31T09:50:20.920Z",
+    "model": "prime-intellect/intellect-4",
+    "tools": [
+      "search_records",
+      "read_document"
+    ]
+  },
+  {
+    "id": "bp-83",
+    "question": "What did the 83% at bp measure?",
+    "mode": "recorded",
+    "startedAt": "2026-12-31T09:53:18.690Z",
+    "model": "prime-intellect/intellect-4",
+    "tools": [
+      "search_records",
+      "look_up_results"
+    ]
+  },
+  {
+    "id": "text2sql-columns",
+    "question": "How did you find the right columns for Text2SQL?",
+    "mode": "recorded",
+    "startedAt": "2026-12-31T09:50:09.473Z",
+    "model": "prime-intellect/intellect-4",
+    "tools": [
+      "search_records"
+    ]
+  }
+]
