@@ -77,8 +77,8 @@
     ]
   }
   </script>
-  <script type="module" crossorigin src="/assets/index-DTRbTpLc.js"></script>
-  <link rel="stylesheet" crossorigin href="/assets/index-Dk4k5WnW.css">
+  <script type="module" crossorigin src="/assets/index-KRzEcpCi.js"></script>
+  <link rel="stylesheet" crossorigin href="/assets/index-DqtuOdP6.css">
 </head>
 <body>
   <a class="skip" href="#steps-title">Skip to the run as text</a>
@@ -108,17 +108,20 @@
           <div class="under">
             <div class="ready" id="ready">
               <p id="ready-title">They are recorded. The agent takes no questions now.</p>
-              <ul aria-labelledby="ask-title">
-                <li><button class="link" type="button">Your agent at bp was 83% accurate. What about the other 17%?</button></li>
-                <li><button class="link" type="button">Who makes the final decision, the AI or a person?</button></li>
-                <li><button class="link" type="button">Our operators spend all day on voice messages in Uzbek. Can AI help them?</button></li>
-                
-                <li><button class="link" type="button">Every vendor promises 99% accuracy. What should I ask them?</button></li>
-                <li><button class="link" type="button">What did you build and then throw away?</button></li>
-                <li><button class="link" type="button">Our AI gives the wrong revenue for last month. How can that happen?</button></li>
-                <li><button class="link" type="button">Do you still build things yourself, or only lead teams?</button></li>
-                
-              </ul>
+              <div class="lists">
+                <ul aria-labelledby="ask-title">
+                  <li><button class="link" type="button">Your agent at bp was 83% accurate. What about the other 17%?</button></li>
+                  <li><button class="link" type="button">Who makes the final decision, the AI or a person?</button></li>
+                </ul>
+                <button class="link more" id="ready-more" type="button" aria-expanded="false" aria-controls="ready-rest">Five more questions</button>
+                <ul id="ready-rest" aria-labelledby="ready-more">
+                  <li><button class="link" type="button">Our operators spend all day on voice messages in Uzbek. Can AI help them?</button></li>
+                  <li><button class="link" type="button">Every vendor promises 99% accuracy. What should I ask them?</button></li>
+                  <li><button class="link" type="button">What did you build and then throw away?</button></li>
+                  <li><button class="link" type="button">Our AI gives the wrong revenue for last month. How can that happen?</button></li>
+                  <li><button class="link" type="button">Do you still build things yourself, or only lead teams?</button></li>
+                </ul>
+              </div>
             </div>
             <div class="notice" id="notice" hidden></div>
           </div>
