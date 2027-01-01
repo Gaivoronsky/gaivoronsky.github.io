@@ -1,70 +1,93 @@
 [
   {
-    "id": "stalled-pilot",
-    "question": "We are a bank with strict data rules and a stalled RAG pilot. Why should we talk to Alexandr?",
+    "id": "stuck-pilot",
+    "question": "Our AI pilot is stuck, and our data cannot leave our servers. Have you dealt with this before?",
     "mode": "recorded",
-    "startedAt": "2026-12-31T09:48:29.570Z",
+    "startedAt": "2027-01-01T09:41:33.645Z",
     "model": "prime-intellect/intellect-4",
     "tools": [
       "search_records",
-      "read_document",
-      "look_up_results"
+      "read_document"
     ]
   },
   {
-    "id": "production-agent",
-    "question": "Have you taken an AI agent into production at a large company?",
+    "id": "other-17",
+    "question": "Your agent at bp was 83% accurate. What about the other 17%?",
     "mode": "recorded",
-    "startedAt": "2026-12-31T09:48:28.277Z",
+    "startedAt": "2027-01-01T09:38:03.483Z",
     "model": "prime-intellect/intellect-4",
     "tools": [
       "search_records",
-      "look_up_timeline",
       "look_up_results",
       "read_document"
     ]
   },
   {
-    "id": "private-data",
-    "question": "What do you do when a client cannot send data to public APIs?",
+    "id": "final-decision",
+    "question": "Who makes the final decision, the AI or a person?",
     "mode": "recorded",
-    "startedAt": "2026-12-31T09:48:35.776Z",
-    "model": "prime-intellect/intellect-4",
-    "tools": [
-      "search_records",
-      "read_document"
-    ]
-  },
-  {
-    "id": "uzbekistan",
-    "question": "What did you build for small businesses in Uzbekistan?",
-    "mode": "recorded",
-    "startedAt": "2026-12-31T09:50:20.920Z",
-    "model": "prime-intellect/intellect-4",
-    "tools": [
-      "search_records",
-      "read_document"
-    ]
-  },
-  {
-    "id": "bp-83",
-    "question": "What did the 83% at bp measure?",
-    "mode": "recorded",
-    "startedAt": "2026-12-31T09:53:18.690Z",
-    "model": "prime-intellect/intellect-4",
-    "tools": [
-      "search_records",
-      "look_up_results"
-    ]
-  },
-  {
-    "id": "text2sql-columns",
-    "question": "How did you find the right columns for Text2SQL?",
-    "mode": "recorded",
-    "startedAt": "2026-12-31T09:50:09.473Z",
+    "startedAt": "2027-01-01T09:38:35.624Z",
     "model": "prime-intellect/intellect-4",
     "tools": [
       "search_records"
+    ]
+  },
+  {
+    "id": "uzbek-voice",
+    "question": "Our operators spend all day on voice messages in Uzbek. Can AI help them?",
+    "mode": "recorded",
+    "startedAt": "2027-01-01T09:39:41.102Z",
+    "model": "prime-intellect/intellect-4",
+    "tools": [
+      "search_records",
+      "look_up_results",
+      "read_document"
+    ]
+  },
+  {
+    "id": "vendor-claims",
+    "question": "Every vendor promises 99% accuracy. What should I ask them?",
+    "mode": "recorded",
+    "startedAt": "2027-01-01T09:40:17.120Z",
+    "model": "prime-intellect/intellect-4",
+    "tools": [
+      "look_up_results",
+      "search_records",
+      "read_document"
+    ]
+  },
+  {
+    "id": "thrown-away",
+    "question": "What did you build and then throw away?",
+    "mode": "recorded",
+    "startedAt": "2027-01-01T09:36:55.204Z",
+    "model": "prime-intellect/intellect-4",
+    "tools": [
+      "search_records",
+      "read_document"
+    ]
+  },
+  {
+    "id": "wrong-revenue",
+    "question": "Our AI gives the wrong revenue for last month. How can that happen?",
+    "mode": "recorded",
+    "startedAt": "2027-01-01T09:42:00.873Z",
+    "model": "prime-intellect/intellect-4",
+    "tools": [
+      "search_records",
+      "read_document"
+    ]
+  },
+  {
+    "id": "still-building",
+    "question": "Do you still build things yourself, or only lead teams?",
+    "mode": "recorded",
+    "startedAt": "2027-01-01T09:35:53.661Z",
+    "model": "prime-intellect/intellect-4",
+    "tools": [
+      "search_records",
+      "look_up_timeline",
+      "read_document"
     ]
   }
 ]
