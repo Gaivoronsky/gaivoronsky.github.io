@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
   <meta charset="utf-8">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self'; connect-src 'self'; base-uri 'none'; form-action 'none'">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self'; connect-src 'self' https://portfolio-agent.gaivoronsky.workers.dev; base-uri 'none'; form-action 'none'">
   <meta name="referrer" content="strict-origin-when-cross-origin">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Alexandr Gaivoronsky, Head of Applied AI at Zentavor</title>
@@ -77,8 +77,8 @@
     ]
   }
   </script>
-  <script type="module" crossorigin src="/assets/index-DeeJtoGi.js"></script>
-  <link rel="stylesheet" crossorigin href="/assets/index-BWBwZvit.css">
+  <script type="module" crossorigin src="/assets/index-DOh_xxdz.js"></script>
+  <link rel="stylesheet" crossorigin href="/assets/index-BDVgLIcY.css">
 </head>
 <body>
   <a class="skip" href="#steps-title">Skip to the run as text</a>
@@ -100,16 +100,22 @@
           </nav>
         </div>
 
-        <div class="ask" id="ask-box">
+        <div class="ask" id="ask-box" tabindex="-1">
           
+          <form id="ask" action="#hero" novalidate>
+            <label for="question">Ask my AI agent about my work</label>
+            <div class="ask-row">
+              <input id="question" name="question" type="text" maxlength="500" enterkeyhint="send" autocomplete="off" placeholder="In English or Russian" aria-describedby="notice">
+              <button class="button quiet" id="ask-submit" type="submit">Ask</button>
+            </div>
+          </form>
           
-          <p class="ask-title" id="ask-title">Replay my AI agent’s answers about my work</p>
           
           <div class="under">
             <div class="ready" id="ready">
-              <p id="ready-title">They are recorded. The agent takes no questions now.</p>
+              <p id="ready-title">Or replay a recorded answer:</p>
               <div class="lists">
-                <ul aria-labelledby="ask-title">
+                <ul aria-labelledby="ready-title">
                   <li><button class="link" type="button">Your agent at bp was 83% accurate. What about the other 17%?</button></li>
                   <li><button class="link" type="button">Who makes the final decision, the AI or a person?</button></li>
                 </ul>
@@ -148,7 +154,7 @@
             <button class="button quiet" id="resume" type="button" hidden>Play</button>
             <button class="button quiet" id="skip" type="button" hidden><span>Skip<span class="to-answer"> to the answer</span></span></button>
             <button class="button quiet" id="replay" type="button" hidden>Replay</button>
-            <button class="button quiet" id="again" type="button" aria-expanded="false" aria-controls="ask-box" hidden>Other questions</button>
+            <button class="button quiet" id="again" type="button" aria-expanded="false" aria-controls="ask-box" hidden>Ask a question</button>
           </div>
           <a class="button quiet second-way" id="telegram-after" href="https://t.me/Gaivoronskyi" hidden><span class="visually-hidden">Write to me on </span>Telegram</a>
         </div>
@@ -178,7 +184,7 @@
         <div class="beside">
           <h3 id="runs-title">Recorded answers</h3>
           <p class="about" id="runs-about">Written by the agent, so they speak of me as “he”.</p>
-          <ul class="runs" id="runs" aria-labelledby="runs-title"><li data-id="stuck-pilot"><b>Our AI pilot is stuck, and our data cannot leave our servers. Have you dealt with this before?</b><details><summary aria-label="Read the answer: Our AI pilot is stuck, and our data cannot leave our servers. Have you dealt with this before?">Read the answer</summary><p>Yes. He built a self-hosted LLM gateway for customers who cannot send data to public APIs, based on LiteLLM and vLLM on an A100 cluster. When a client cannot send data to public APIs, he builds self-hosted LLM infrastructure so that no request goes to a public model API. In a cross-functional team at bp he took a GenAI support agent from proof of concept to production.</p></details></li><li data-id="other-17"><b>Your agent at bp was 83% accurate. What about the other 17%?</b><details><summary aria-label="Read the answer: Your agent at bp was 83% accurate. What about the other 17%?">Read the answer</summary><p>The 83% accuracy on incident categorisation was the result of the team he was part of. It covered incident categorisation, not answer correctness. For troubleshooting, the agent gave engineers one or two hypotheses and showed where to check, and the engineer made the call. In a post he wrote: "83% means the architecture has to make the remaining cases easy to catch".</p></details></li><li data-id="final-decision"><b>Who makes the final decision, the AI or a person?</b><details><summary aria-label="Read the answer: Who makes the final decision, the AI or a person?">Read the answer</summary><p>At bp the support agent gave engineers one or two hypotheses, and the engineer made the call about the cause of a failure. At VkusVill the systems drafted replies, which the operators checked. At SWAZE complex cases go to a human operator with the full history.</p></details></li><li data-id="uzbek-voice"><b>Our operators spend all day on voice messages in Uzbek. Can AI help them?</b><details><summary aria-label="Read the answer: Our operators spend all day on voice messages in Uzbek. Can AI help them?">Read the answer</summary><p>Yes. In SWAZE, a Zentavor team project for customer support in small businesses in Uzbekistan, the agent understands voice messages in Uzbek. Its published team results: 60% less workload for operators and an average response time of 15 seconds or less. Alexandr built the core of SWAZE together with a colleague, while another colleague led the delivery.</p></details></li><li data-id="vendor-claims"><b>Every vendor promises 99% accuracy. What should I ask them?</b><details><summary aria-label="Read the answer: Every vendor promises 99% accuracy. What should I ask them?">Read the answer</summary><p>Ask which task was tested, on what data, and where people still need to review the result. Ask what "correct" means: in one benchmark run of the telecom Text2SQL service, the team he was part of scored 99.5% syntactically correct but only 62% correct in meaning. Ask who counted correctness, a judge model or real execution, and which examples were in the prompt.</p></details></li><li data-id="thrown-away"><b>What did you build and then throw away?</b><details><summary aria-label="Read the answer: What did you build and then throw away?">Read the answer</summary><p>In the telecom Text2SQL project, the team he was part of built two reviewers on the same model as the generator; correct answers did not grow while the reviewers used 1.7 times as many tokens, and they found only a third of the wrong queries, so they were not taken into the service. The team also tried a concept graph twice, and it lost to a flat list both times.</p></details></li><li data-id="wrong-revenue"><b>Our AI gives the wrong revenue for last month. How can that happen?</b><details><summary aria-label="Read the answer: Our AI gives the wrong revenue for last month. How can that happen?">Read the answer</summary><p>In the telecom Text2SQL service he was part of, wrong revenue for a month can come from choosing the wrong report: closed months use the monthly report, while a month not yet closed uses the daily one, and the two look the same. Without the mandatory segment filter the sums come out too high. The daily report also has three money columns with identical sample values, and only one of them counts as revenue.</p></details></li><li data-id="still-building"><b>Do you still build things yourself, or only lead teams?</b><details><summary aria-label="Read the answer: Do you still build things yourself, or only lead teams?">Read the answer</summary><p>He does both. As Head of Applied AI at Zentavor since August 2025 he leads engineering teams, responsible for architecture, delivery and pre-sales. He still builds himself: he developed the Text2SQL engine of an enterprise data copilot for a big telecom operator, as part of a team, and a self-hosted LLM gateway, and implemented conversational sales and booking assistants in pilots for small businesses in Uzbekistan.</p></details></li></ul>
+          <ul class="runs" id="runs" aria-labelledby="runs-title"><li data-id="stuck-pilot"><b>Our AI pilot is stuck, and our data cannot leave our servers. Have you dealt with this before?</b><details><summary aria-label="Read the answer: Our AI pilot is stuck, and our data cannot leave our servers. Have you dealt with this before?">Read the answer</summary><p>Yes. He built self-hosted AI infrastructure for clients who cannot send data to public APIs, so that no request goes to a public model API; at Zentavor he developed such a gateway with LiteLLM and vLLM on an A100 cluster. In a cross-functional team at bp he also took a GenAI support agent from proof of concept to production.</p></details></li><li data-id="other-17"><b>Your agent at bp was 83% accurate. What about the other 17%?</b><details><summary aria-label="Read the answer: Your agent at bp was 83% accurate. What about the other 17%?">Read the answer</summary><p>The team he was part of measured 83% accuracy on incident categorisation at bp. Alexandr wrote that the remaining cases are part of the design: "83% means the architecture has to make the remaining cases easy to catch". For troubleshooting, the agent gave engineers one or two hypotheses and showed where to check, and the engineer made the call.</p></details></li><li data-id="final-decision"><b>Who makes the final decision, the AI or a person?</b><details><summary aria-label="Read the answer: Who makes the final decision, the AI or a person?">Read the answer</summary><p>At bp the support agent gave engineers one or two hypotheses and showed where to check, and the engineer made the call on what had caused a failure. For the grocery chain VkusVill his systems drafted replies, which the operators checked. In SWAZE, customer support for small businesses in Uzbekistan, complex cases go to a human operator with the full history.</p></details></li><li data-id="uzbek-voice"><b>Our operators spend all day on voice messages in Uzbek. Can AI help them?</b><details><summary aria-label="Read the answer: Our operators spend all day on voice messages in Uzbek. Can AI help them?">Read the answer</summary><p>Yes, AI can help them: in SWAZE, customer support for small businesses in Uzbekistan, an AI agent understands voice messages in Uzbek. Complex cases go to a human operator with the full history. The team's published results there: 60% less workload for operators and an average response time of 15 seconds or less.</p></details></li><li data-id="vendor-claims"><b>Every vendor promises 99% accuracy. What should I ask them?</b><details><summary aria-label="Read the answer: Every vendor promises 99% accuracy. What should I ask them?">Read the answer</summary><p>Ask them which task was tested, on what data, and where people still have to review the result, that is how Alexandr treats an accuracy figure. In his telecom work the team he was part of measured 99.5% of generated queries with no syntax errors, while a second AI model, used as a judge, found only 62% correct in meaning, so ask who counted the correct answers and which examples were in the prompt.</p></details></li><li data-id="thrown-away"><b>What did you build and then throw away?</b><details><summary aria-label="Read the answer: What did you build and then throw away?">Read the answer</summary><p>In the telecom Text2SQL project the team he was part of tried two AI reviewers that checked every generated query; they were right in 4 of 5 objections but caught only a third of the wrong queries, so the team did not take them into the service. They also tried a concept graph twice in place of a plain list of tables and columns, and both times the plain list did better.</p></details></li><li data-id="wrong-revenue"><b>Our AI gives the wrong revenue for last month. How can that happen?</b><details><summary aria-label="Read the answer: Our AI gives the wrong revenue for last month. How can that happen?">Read the answer</summary><p>Wrong revenue for a closed month can happen when the AI takes the daily report instead of the monthly one, as it once did in his work for a large telecom operator. Sums come out too high when a filter for corporate customers is missing: the team he was part of measured it missing in 61 of 75 queries.</p></details></li><li data-id="still-building"><b>Do you still build things yourself, or only lead teams?</b><details><summary aria-label="Read the answer: Do you still build things yourself, or only lead teams?">Read the answer</summary><p>Both. He still builds: as Head of Applied AI at Zentavor he developed the Text2SQL engine of an enterprise data copilot for a big telecom operator, as part of a team. Leading is the other half: he heads technology and is responsible for architecture, delivery and pre-sales in engineering teams.</p></details></li></ul>
         </div>
       </div>
     </section>
@@ -200,7 +206,7 @@
           <p>Zentavor is an AI and machine learning company that builds agents, ML systems and data platforms for enterprises. I head technology there and am responsible for architecture, delivery and pre-sales in the engineering teams. I also take a direct part in growing the company and set its direction.</p>
           <ul>
             <li>For a large telecom operator’s data copilot I developed, as part of a team, the engine that turns a question into a database query (Text2SQL). It has role-based access, sign-in through OpenID Connect and audit logging. Built with LangGraph, Neo4j, Elasticsearch and Qdrant.</li>
-            <li>For customers who cannot send data to public APIs, I developed a self-hosted gateway to language models. It runs on an A100 cluster with LiteLLM and vLLM.</li>
+            <li>For customers who cannot send data to public APIs, I developed a self-hosted gateway to language models. I built it with LiteLLM and vLLM on an A100 cluster.</li>
             <li>For small businesses in Uzbekistan I implemented sales and booking assistants. The bot recommends the right product or service and books the customer directly in Telegram. The pilots were in electronics retail, car servicing and cleaning.</li>
             <li>I lead pre-sales in Central Asia and MENA and have scoped programmes for banks, telecoms, mining companies and government.</li>
             <li>I set the technical direction for internal AI platforms: document intelligence, hybrid enterprise search and multi-agent orchestration.</li>
@@ -352,10 +358,10 @@
       <article class="role">
         <header><h3>How an answer is made</h3></header>
         <div class="role-text">
-          <p>This is how the recorded answers were made. The agent takes no questions now.</p>
+          
           <ol class="numbered">
             <li>The site checks that the question has 3 to 500 characters and is made of words.</li>
-            <li>The agent starts with only its instructions and the question. It decides for itself what to look up. It has four tools: a keyword search over 180 short records of my work that returns the 5 closest, a reader for whole documents, a table of my posts with their dates, and a table of 25 figures. It can go to its tools twice, with up to 6 requests in all.</li>
+            <li>The agent starts with only its instructions and the question. It decides for itself what to look up. It has four tools: a keyword search over 185 short records of my work that returns the 5 closest, a reader for whole documents, a table of my posts with their dates, and a table of 25 figures. It can go to its tools twice, with up to 6 requests in all.</li>
             <li>Then it thinks and writes the answer, with an instruction to cite a record after every claim. The whole run takes up to 4 calls of the model.</li>
             <li>Before you see the answer, ordinary code checks it. The agent must have been given every record it cites, every number and date must be in a cited record, and a team’s result must be called one. The code also checks the length and the language. If something is wrong, the site can send the answer back once. Any fault that remains is listed under “Every step of this run”. Code cannot tell whether a sentence is true to its record, so open the record and compare.</li>
           </ol>
@@ -365,17 +371,17 @@
       <article class="role">
         <header><h3>What you see</h3></header>
         <div class="role-text">
-          <p>The field is all 180 records, and each card shows the first words of one. A search runs through the rows, and the better a card matches, the higher it rises. The other tools move the field in their own ways: the figures step forward, the cards lie down under a line of years, or they gather into their documents. All the words, numbers and times come from this run. The site cannot time the tools themselves. They are ordinary code and take almost no time, so what you wait for is the model.</p>
+          <p>The field is all 185 records, and each card shows the first words of one. A search runs through the rows, and the better a card matches, the higher it rises. The other tools move the field in their own ways: the figures step forward, the cards lie down under a line of years, or they gather into their documents. All the words, numbers and times come from this run. The site cannot time the tools themselves. They are ordinary code and take almost no time, so what you wait for is the model.</p>
           <p>In a request, orange words come from the question, yellow ones from what the agent was told beforehand, outlined ones from a record it had read, and black ones are its own. The pile behind the front sheet is what the agent has to read. The yellow strip is its instructions, word for word.</p>
           <p>When the answer is ready, the whole run becomes one picture that leads from the question to the answer. Each phrase of the answer has the colour of the record it cites, and a band of that colour leads back to the record. The wider the band, the more words of the answer rest on it. There are only five colours, so any further record is dark grey. Pale grey was found but is not in the answer. Tools the agent did not use are named below the picture, and you can open those too. The links come from code that compares words and record ids. They do not show what the model used.</p>
-          <p>The recorded answers are real answers from this agent. The questions were written for this page. Each was asked several times while the agent was being built, and one run was kept. A replay tells you how its speed compares with the original, unless you hurry it along by scrolling. Below the first screen you can read every step as text.</p>
+          <p>The recorded answers are real answers from this agent. The questions were written for this page. Each was asked several times while the agent was being built, and one run was kept. A replay tells you how its speed compares with the original, unless you hurry it along by scrolling. A live answer is shown as it happens. Below the first screen you can read every step as text.</p>
         </div>
       </article>
 
       <article class="role">
         <header><h3>Which models answer</h3></header>
         <div class="role-text">
-          <p>INTELLECT-4 goes first, through OpenRouter. If it fails before it has written a word of the answer, GLM-5.3 takes over, and after that Gemma 4. The same happens when an answer is not in the language of the question. All three are paid models, and an answer usually costs a tenth of a cent or less. “Every step of this run” names the model, the company that ran it and the price of every call.</p>
+          <p>INTELLECT-4 goes first, through OpenRouter. If it fails before it has written a word of the answer, GLM-5.3 takes over, and after that Gemma 4. The same happens when an answer is not in the language of the question. All three are paid models, and an answer usually costs one or two tenths of a cent. “Every step of this run” names the model, the company that ran it and the price of every call.</p>
         </div>
       </article>
 
@@ -383,18 +389,22 @@
         <header><h3>Limits</h3></header>
         <div class="role-text">
           
+          <p>The site allows <span data-limit="MAX_QUESTIONS_PER_VISITOR">20</span> questions a day per visitor and <span data-limit="MAX_MODEL_CALLS_PER_DAY">900</span> model calls a day in total, and it stops for the day once live answers have cost <span data-limit="MAX_SPEND_USD_PER_DAY">$1</span>. People behind one network address count as one visitor. One question takes up to 4 of these calls, and two questions of one visitor can be answered at the same time. The counts start again at midnight UTC. When a limit is reached, the search still runs and shows what it found, and the recorded answers still play.</p>
+          
           <p>The agent knows only the records it was given, and a model can still misread them. Open the record before you rely on a sentence.</p>
         </div>
       </article>
 
       
-      
       <article class="role">
-        <header><h3>What happens to your visit</h3></header>
+        <header><h3>What happens to your question</h3></header>
         <div class="role-text">
-          <p>This page is on GitHub Pages. GitHub sees your network address, as every web host does, and logs it for security. The page itself sends nothing and keeps nothing about you.</p>
+          <p>This page is on GitHub Pages, and the agent runs at Cloudflare. Your question goes there, and then to OpenRouter and to the company that runs the model. Please leave out anything confidential.</p>
+          <p>An answer that passed the check is kept at Cloudflare for up to 7 days, so that the same question gets it at once. The question itself is taken out, and the answer is not linked to who asked. The agent’s thoughts and searches are stored too, and like the answer they often repeat the question.</p>
+          <p>GitHub and Cloudflare see your network address, as every web host does, and GitHub logs it for security. To count questions, a scrambled form of the address is kept at Cloudflare until the end of the day. OpenRouter does not get the address. Whatever is deleted at Cloudflare can still be restored for 30 days.</p>
         </div>
       </article>
+      
       
     </section>
   </main>

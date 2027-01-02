@@ -3,7 +3,7 @@
     "id": "stuck-pilot",
     "question": "Our AI pilot is stuck, and our data cannot leave our servers. Have you dealt with this before?",
     "mode": "recorded",
-    "startedAt": "2027-01-01T09:41:33.645Z",
+    "startedAt": "2027-01-02T00:33:09.108Z",
     "model": "prime-intellect/intellect-4",
     "tools": [
       "search_records",
@@ -14,7 +14,7 @@
     "id": "other-17",
     "question": "Your agent at bp was 83% accurate. What about the other 17%?",
     "mode": "recorded",
-    "startedAt": "2027-01-01T09:38:03.483Z",
+    "startedAt": "2027-01-02T00:33:58.059Z",
     "model": "prime-intellect/intellect-4",
     "tools": [
       "search_records",
@@ -26,7 +26,7 @@
     "id": "final-decision",
     "question": "Who makes the final decision, the AI or a person?",
     "mode": "recorded",
-    "startedAt": "2027-01-01T09:38:35.624Z",
+    "startedAt": "2027-01-02T00:34:22.461Z",
     "model": "prime-intellect/intellect-4",
     "tools": [
       "search_records"
@@ -36,7 +36,7 @@
     "id": "uzbek-voice",
     "question": "Our operators spend all day on voice messages in Uzbek. Can AI help them?",
     "mode": "recorded",
-    "startedAt": "2027-01-01T09:39:41.102Z",
+    "startedAt": "2027-01-02T00:36:11.992Z",
     "model": "prime-intellect/intellect-4",
     "tools": [
       "search_records",
@@ -48,10 +48,9 @@
     "id": "vendor-claims",
     "question": "Every vendor promises 99% accuracy. What should I ask them?",
     "mode": "recorded",
-    "startedAt": "2027-01-01T09:40:17.120Z",
+    "startedAt": "2027-01-02T00:48:10.847Z",
     "model": "prime-intellect/intellect-4",
     "tools": [
-      "look_up_results",
       "search_records",
       "read_document"
     ]
@@ -60,7 +59,7 @@
     "id": "thrown-away",
     "question": "What did you build and then throw away?",
     "mode": "recorded",
-    "startedAt": "2027-01-01T09:36:55.204Z",
+    "startedAt": "2027-01-02T00:46:20.516Z",
     "model": "prime-intellect/intellect-4",
     "tools": [
       "search_records",
@@ -71,23 +70,21 @@
     "id": "wrong-revenue",
     "question": "Our AI gives the wrong revenue for last month. How can that happen?",
     "mode": "recorded",
-    "startedAt": "2027-01-01T09:42:00.873Z",
+    "startedAt": "2027-01-02T00:47:10.471Z",
     "model": "prime-intellect/intellect-4",
     "tools": [
-      "search_records",
-      "read_document"
+      "search_records"
     ]
   },
   {
     "id": "still-building",
     "question": "Do you still build things yourself, or only lead teams?",
     "mode": "recorded",
-    "startedAt": "2027-01-01T09:35:53.661Z",
+    "startedAt": "2027-01-02T00:33:49.338Z",
     "model": "prime-intellect/intellect-4",
     "tools": [
-      "search_records",
       "look_up_timeline",
-      "read_document"
+      "search_records"
     ]
   }
 ]
